@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="174" viewBox="0 0 1200 174">
+<title>S.O.T.A. Labs — Building intelligence, cell by cell.</title>
+<defs>
+<linearGradient id="g"><stop stop-color="#ffad13"/><stop offset=".55" stop-color="#ffda74"/><stop offset="1" stop-color="#ffb525"/></linearGradient>
+<radialGradient id="r"><stop stop-color="#ffbe43"/><stop offset=".26" stop-color="#f59012" stop-opacity=".6"/><stop offset="1" stop-color="#e37600" stop-opacity="0"/></radialGradient>
+<filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+<path id="cell" d="M0-20 17.32-10V10L0 20-17.32 10V-10Z"/>
+<pattern id="mesh" width="138.56" height="80" patternUnits="userSpaceOnUse"><path d="M0 0H46.19L69.28 40 46.19 80H0M69.28 40H115.47L138.56 0M115.47 40 138.56 80" fill="none" stroke="#ffb732" stroke-width="2"/></pattern>
+<linearGradient id="fade"><stop offset=".66" stop-color="#0c0f14"/><stop offset="1" stop-color="#0c0f14" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="174" rx="12" fill="#0c0f14"/>
+<g transform="translate(875 77) rotate(-23) skewX(-18)"><ellipse cx="233" cy="40" rx="190" ry="86" fill="url(#r)" opacity=".55"/><rect width="440" height="160" y="-80" fill="url(#mesh)" filter="url(#b)"/><rect width="440" height="160" y="-80" fill="url(#mesh)" opacity=".78"/><ellipse cx="208" cy="40" rx="36" ry="12" fill="url(#r)"/></g>
+<rect width="1200" height="174" fill="url(#fade)"/><rect y="100" width="1200" height="74" fill="#0c0f14" fill-opacity=".93"/>
+<g fill="none" stroke="#ffc443" stroke-width="2.6" stroke-linejoin="round"><use href="#cell" x="69" y="36"/><use href="#cell" x="50" y="69"/><use href="#cell" x="88" y="69"/></g>
+<g font-family="Arial,Helvetica,sans-serif" fill="#f7f8fa"><text x="128" y="55" font-size="46" font-weight="bold" letter-spacing="1">S.O.T.A. <tspan fill="url(#g)">Labs</tspan></text><text x="130" y="83" fill="#afb4bf" font-size="20" letter-spacing="2.2">State of the Art</text><path d="M470 21V85" stroke="#e9b33c"/><text x="515" y="61" font-size="26" font-style="italic">Building intelligence, cell by cell.</text>
+<g transform="translate(32 119)"><path transform="translate(0 3) scale(1.25)" stroke="#ffc43d" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none" d="M8 2h8M10 2v7L3 20q-1 2 2 2h14q3 0 2-2L14 9V2M7 15h10"/><text x="46" y="14" font-size="18" font-weight="700">MANUKA</text><text x="46" y="36" font-size="17" fill="#c9ced6">Research</text></g>
+<g transform="translate(230 119)"><path transform="translate(0 3) scale(1.25)" stroke="#ffc43d" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none" d="M7 6l-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/><text x="46" y="14" font-size="18" font-weight="700">ACACIA</text><text x="46" y="36" font-size="17" fill="#c9ced6">Projects</text></g>
+<g transform="translate(416 119)"><path transform="translate(0 3) scale(1.25)" stroke="#ffc43d" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none" d="M6 3h12v6a6 6 0 0 1-12 0ZM6 5H1q0 8 6 7m11-7h5q0 8-6 7M12 15v6m-5 0h10"/><text x="46" y="14" font-size="18" font-weight="700">CLOVER</text><text x="46" y="36" font-size="17" fill="#c9ced6">Competitions</text></g>
+<g transform="translate(632 119)"><path transform="translate(0 3) scale(1.25)" stroke="#ffc43d" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none" d="M12 5Q7 2 1 4v16q6-2 11 1 5-3 11-1V4q-6-2-11 1V21"/><text x="46" y="14" font-size="18" font-weight="700">LINDEN</text><text x="46" y="36" font-size="17" fill="#c9ced6">Learning</text></g>
+<g transform="translate(818 119)"><path transform="translate(0 3) scale(1.25)" stroke="#ffc43d" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none" d="M1 7l11-5 11 5-11 5ZM1 12l11 5 11-5M1 17l11 5 11-5"/><text x="46" y="14" font-size="18" font-weight="700">FOREST</text><text x="46" y="36" font-size="17" fill="#c9ced6">Open Source</text></g>
+<g transform="translate(1026 119)"><path transform="translate(0 3) scale(1.25)" stroke="#ffc43d" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none" d="M5 4Q-2 12 5 20m14-16q7 8 0 16M8 7q-4 5 0 10m8-10q4 5 0 10M12 10a2 2 0 1 0 .01 0"/><text x="46" y="14" font-size="18" font-weight="700">ORANGE</text><text x="46" y="36" font-size="17" fill="#c9ced6">Media</text></g>
+</g></svg>

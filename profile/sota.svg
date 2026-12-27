@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 176" width="1000" height="176">
+<title>S.O.T.A. Labs — AI Research and Engineering</title>
+<defs><pattern id="comb" width="78" height="45.034" patternUnits="userSpaceOnUse"><path d="M0 0H26L39 22.517 26 45.034H0M39 22.517H65L78 0M65 22.517 78 45.034" fill="none" stroke="#ffbd42" stroke-opacity=".4"/></pattern><linearGradient id="fade"><stop stop-color="#10151b" offset=".48"/><stop stop-color="#10151b" stop-opacity="0" offset="1"/></linearGradient></defs>
+<rect width="1000" height="176" rx="16" fill="#10151b"/><rect width="1000" height="176" rx="16" fill="url(#comb)"/><rect width="1000" height="176" rx="16" fill="url(#fade)"/>
+<g stroke="#ffc453" stroke-width="4" fill="none" stroke-linejoin="round"><path d="M50 64 91 40 132 64V112L91 136 50 112Z M50 64 91 88 132 64 M91 88V136"/><path d="M66 74V103L91 118V88Z" fill="#ffc453"/></g>
+<g font-family="Arial, sans-serif"><text x="168" y="88" font-size="54" font-weight="700" fill="#f8fafc">S.O.T.A. <tspan fill="#ffc453">Labs</tspan></text><text x="170" y="126" font-size="23" fill="#c2ccd7">AI Research &amp; Engineering</text></g>
+<path d="M741 67.551H767L780 90.068 767 112.585H741L728 90.068Z" fill="#ffc453"/></svg>

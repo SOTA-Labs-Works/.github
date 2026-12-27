@@ -1,26 +1,20 @@
-# S.O.T.A. Labs
+![S.O.T.A. Labs — AI Research and Engineering](https://raw.githubusercontent.com/SOTA-Labs-Works/.github/main/profile/sota.svg)
 
-**Learn. Build. Explore.**
+[S.O.T.A. Labs](https://github.com/SOTA-Labs-Works) is [Ilya Trofimov’s](https://github.com/ilu-shaa) personal portfolio. My current focus is efficient computer vision on devices with limited computing power.
 
-S.O.T.A. Labs is a space for learning, engineering and experiments, organized around six honey-inspired directions.
+## Featured project
 
-## Directions
+**[FireSpotter](https://github.com/ilu-shaa/FireSpotter)** · Python · ONNX Runtime
 
-| Direction | Focus |
-| --- | --- |
-| LINDEN | Learning & Fundamentals |
-| ACACIA | Engineering & Projects |
-| MANUKA | Research & Experiments |
-| CLOVER | Competitions & Hackathons |
-| FOREST | Open Source & Tools |
-| ORANGE | Articles & Media |
+A two-stage pipeline for detecting fire and smoke in video. A lightweight classifier selects frames for a second model that locates the objects. [See how the models work together →](https://github.com/ilu-shaa/FireSpotter/blob/main/hybrid_inference.py)
 
-These directions are a framework for ongoing and future work.
+## Tracks
 
-## Related project
-
-[FireSpotter](https://github.com/ilu-shaa/FireSpotter) is a hybrid fire and smoke detection project using EfficientNet and YOLOv5, optimized for CPU and real-time use. It lives in the personal account.
-
----
-
-Personal profile: [Iluha Trofimov / Илья Трофимов](https://github.com/ilu-shaa)
+| Track | Focus | What belongs here |
+| :--- | :--- | :--- |
+| 🟡 **LINDEN** | Learning | Math notes, algorithms and models built from scratch |
+| 🟡 **ACACIA** | Engineering | Working applications and systems such as [FireSpotter](https://github.com/ilu-shaa/FireSpotter) |
+| 🟡 **MANUKA** | Research | Paper reproductions, hypotheses and controlled experiments |
+| 🟡 **CLOVER** | Competitions | Hackathon solutions, validation methods and results |
+| 🟡 **FOREST** | Open source | Reusable tools, libraries and contributions |
+| 🟡 **ORANGE** | Writing | Technical articles, tutorials and talks |

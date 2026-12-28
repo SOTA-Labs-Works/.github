@@ -13,7 +13,7 @@
 
 ### ACACIA · Projects
 
-[**FireSpotter**](https://github.com/SOTA-Labs-Works/FireSpotter) detects fire and smoke in video.
+[**FireSpotter**](https://github.com/SOTA-Labs-Works/FireSpotter) detects fire and smoke in video using a classifier and an object detector.
 
 <!-- ACACIA: Add a line below for each new entry. Example: - [Title](https://github.com/OWNER/REPO) — One sentence. -->
 
@@ -24,7 +24,7 @@
 
 ### MANUKA · Research
 
-Experiments, paper reproductions and technical reports.
+Research questions, experiment notes and attempts to reproduce published results.
 
 <!-- MANUKA: Add a line below for each new entry. Example: - [Title](https://github.com/OWNER/REPO) — One sentence. -->
 
@@ -43,7 +43,7 @@ Experiments, paper reproductions and technical reports.
 
 ### CLOVER · Competitions
 
-Kaggle solutions and hackathon entries.
+Kaggle entries and hackathon projects, with notes on validation and scoring.
 
 <!-- CLOVER: Add a line below for each new entry. Example: - [Title](https://github.com/OWNER/REPO) — One sentence. -->
 
@@ -60,7 +60,7 @@ Kaggle solutions and hackathon entries.
 
 ### LINDEN · Learning
 
-Study notes, practice notebooks and worked examples.
+Notes, notebooks and small examples that explain one concept at a time.
 
 <!-- LINDEN: Add a line below for each new entry. Example: - [Title](https://github.com/OWNER/REPO) — One sentence. -->
 

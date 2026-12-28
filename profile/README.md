@@ -1,18 +1,76 @@
-![S.O.T.A. Labs — AI Research and Engineering](https://raw.githubusercontent.com/SOTA-Labs-Works/.github/main/profile/honeycomb.svg?v=4)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SOTA-Labs-Works/.github/main/profile/sota-labs.webp" width="100%" alt="S.O.T.A. Labs" />
+</p>
 
-[S.O.T.A. Labs](https://github.com/SOTA-Labs-Works) is [Ilya Trofimov’s](https://github.com/ilu-shaa) personal portfolio. My current focus is efficient computer vision on devices with limited computing power.
+<p align="center">
+  <a href="https://github.com/ilu-shaa">Ilya Trofimov</a> &nbsp; · &nbsp;
+  <a href="https://github.com/orgs/SOTA-Labs-Works/repositories">All repositories</a>
+</p>
 
-## Featured project
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**[FireSpotter](https://github.com/SOTA-Labs-Works/FireSpotter)** · Python · ONNX Runtime
+### ACACIA · Projects
 
-A two-stage pipeline for detecting fire and smoke in video. A lightweight classifier selects frames for a second model that locates the objects. [See how the models work together →](https://github.com/SOTA-Labs-Works/FireSpotter/blob/main/hybrid_inference.py)
+[**FireSpotter**](https://github.com/SOTA-Labs-Works/FireSpotter) detects fire and smoke in video.
 
-## Tracks
+<!-- ACACIA: Add a line below for each new entry. Example: - [Title](https://github.com/OWNER/REPO) — One sentence. -->
 
-| Track | Focus | Projects and plans |
-| --- | --- | --- |
-| **MANUKA** | Research | Planned studies on personalized TinyML and inference optimization for small language models |
-| **ACACIA** | Engineering | [FireSpotter](https://github.com/SOTA-Labs-Works/FireSpotter) · Fire and smoke detection on edge devices |
-| **CLOVER** | Competitions | Kaggle plans · Name That LLM and Santa 2026 |
-| **LINDEN** | Learning | Agentic-Engineering · [Personal profile](https://github.com/ilu-shaa) |
+[Inference code →](https://github.com/SOTA-Labs-Works/FireSpotter/blob/main/hybrid_inference.py)
+
+</td>
+<td width="50%" valign="top">
+
+### MANUKA · Research
+
+Experiments, paper reproductions and technical reports.
+
+<!-- MANUKA: Add a line below for each new entry. Example: - [Title](https://github.com/OWNER/REPO) — One sentence. -->
+
+<details>
+<summary>Planned</summary>
+
+- Personalized TinyML
+- SLM Inference Optimization
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### CLOVER · Competitions
+
+Kaggle solutions and hackathon entries.
+
+<!-- CLOVER: Add a line below for each new entry. Example: - [Title](https://github.com/OWNER/REPO) — One sentence. -->
+
+<details>
+<summary>Planned</summary>
+
+- Name That LLM
+- Santa 2026
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+### LINDEN · Learning
+
+Study notes, practice notebooks and worked examples.
+
+<!-- LINDEN: Add a line below for each new entry. Example: - [Title](https://github.com/OWNER/REPO) — One sentence. -->
+
+<details>
+<summary>Planned</summary>
+
+- Agentic-Engineering
+
+</details>
+
+</td>
+</tr>
+</table>

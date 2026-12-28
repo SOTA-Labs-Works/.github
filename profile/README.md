@@ -1,4 +1,4 @@
-![S.O.T.A. Labs — AI Research and Engineering](https://raw.githubusercontent.com/SOTA-Labs-Works/.github/main/profile/honeycomb.svg)
+![S.O.T.A. Labs — AI Research and Engineering](https://raw.githubusercontent.com/SOTA-Labs-Works/.github/main/profile/honeycomb.svg?v=4)
 
 [S.O.T.A. Labs](https://github.com/SOTA-Labs-Works) is [Ilya Trofimov’s](https://github.com/ilu-shaa) personal portfolio. My current focus is efficient computer vision on devices with limited computing power.
 
@@ -10,11 +10,9 @@ A two-stage pipeline for detecting fire and smoke in video. A lightweight classi
 
 ## Tracks
 
-| Track | Focus | What belongs here |
-| :--- | :--- | :--- |
-| **LINDEN** | Learning | Math notes, algorithms and models built from scratch |
-| **ACACIA** | Engineering | Working applications and systems such as [FireSpotter](https://github.com/ilu-shaa/FireSpotter) |
-| **MANUKA** | Research | Paper reproductions, hypotheses and controlled experiments |
-| **CLOVER** | Competitions | Hackathon solutions, validation methods and results |
-| **FOREST** | Open source | Reusable tools, libraries and contributions |
-| **ORANGE** | Writing | Technical articles, tutorials and talks |
+| Track | Focus | Projects and plans |
+| --- | --- | --- |
+| **MANUKA** | Research | Planned studies on personalized TinyML and inference optimization for small language models |
+| **ACACIA** | Engineering | [FireSpotter](https://github.com/ilu-shaa/FireSpotter) · Fire and smoke detection on edge devices |
+| **CLOVER** | Competitions | Kaggle plans · Name That LLM and Santa 2026 |
+| **LINDEN** | Learning | Agentic-Engineering · [Personal profile](https://github.com/ilu-shaa) |
